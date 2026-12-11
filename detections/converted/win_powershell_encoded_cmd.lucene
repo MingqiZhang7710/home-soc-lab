@@ -1,0 +1,1 @@
+(data.win.system.channel:Microsoft\-Windows\-Sysmon\/Operational AND data.win.system.eventID:1) AND ((data.win.eventdata.image:(*\\\\powershell.exe OR *\\\\pwsh.exe)) AND (data.win.eventdata.commandLine:(*\ \-e\ * OR *\ \-en\ * OR *\ \-enc\ * OR *\ \-enco* OR *\ \-EncodedCommand*)))

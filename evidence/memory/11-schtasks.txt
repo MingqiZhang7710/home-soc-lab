@@ -1,0 +1,325 @@
+Volatility 3 Framework 2.28.2
+
+Task Name	Principal ID	Display Name	Enabled	Creation Time	Last Run Time	Last Successful Run Time	Trigger Type	Trigger Description	Action Type	Action	Action Arguments	Action Context	Working Directory	Key Name
+
+-	Author	-	-	2026-12-10 21:00:50.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:57.000000 UTC	-	-	ComHandler	{429bc048-379e-45e0-80e4-eb1977941b5c}	/RuntimeWide	Author	N/A	{01612C27-6C74-4BA7-A9FC-F7D32415C0D4}
+-	InteractiveUsers	-	True	2026-12-11 06:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 06:58:30.000000 UTC	Logon	Logon trigger	ComHandler	{d0582e3b-3126-4caa-9155-ac37c912a489}	-	InteractiveUsers	N/A	{023A6A90-6810-4BBD-8F9E-AFF9981BD6A4}
+-	AnyUser	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Logon	Logon trigger	-	-	-	AnyUser	-	{04892587-5533-4489-BA29-1DCC36FCB007}
+-	AnyUser	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Time	-	-	-	-	AnyUser	-	{04892587-5533-4489-BA29-1DCC36FCB007}
+-	AnyUser	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7570bca322028f02	-	-	-	AnyUser	-	{04892587-5533-4489-BA29-1DCC36FCB007}
+-	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Time	-	ComHandler	{d5a04d91-6fe6-4fe4-a98a-feb4500c5af7}	-	LocalSystem	N/A	{053354A1-BDC4-419C-89B7-EC01731AF165}
+Data Integrity Scan for Crash Recovery	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca32907950a	ComHandler	{dcfd3ea8-d960-4719-8206-490ae315f94f}	-CrashRecovery	LocalSystem	N/A	{058FF498-213D-4A09-88C1-001C8A8FF1DB}
+-	System	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:36.000000 UTC	-	-	Exe	%windir%\system32\disksnapshot.exe	-z	System	-	{065878B2-62BA-48EC-9033-06E00B0E3945}
+XblGameSaveTask	LocalSystem	-	False	-	2026-12-09 20:46:40.000000 UTC	-	Logon	Logon trigger	Exe	%windir%\System32\XblGameSaveTask.exe	standby	LocalSystem	-	{08096759-0895-4572-A56D-BF687397A9DF}
+-	LocalSystem	-	False	2026-12-10 00:14:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:14:32.000000 UTC	Boot	Boot trigger	ComHandler	{f3a219c3-2698-4cbf-9c07-37edb8e72e6}	-	LocalSystem	N/A	{086B6188-FDC7-406C-9AC7-C9B32B6E7716}
+-	LocalSystem	-	False	2026-12-10 00:14:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:14:32.000000 UTC	Time	-	ComHandler	{f3a219c3-2698-4cbf-9c07-37edb8e72e6}	-	LocalSystem	N/A	{086B6188-FDC7-406C-9AC7-C9B32B6E7716}
+-	LocalSystem	-	False	2026-12-10 00:14:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:14:32.000000 UTC	WindowsNotificationFacility	WNF state 7538bda33e06830d	ComHandler	{f3a219c3-2698-4cbf-9c07-37edb8e72e6}	-	LocalSystem	N/A	{086B6188-FDC7-406C-9AC7-C9B32B6E7716}
+-	LocalSystem	-	False	2026-12-10 00:14:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:14:32.000000 UTC	WindowsNotificationFacility	WNF state 7518bca33e06830d	ComHandler	{f3a219c3-2698-4cbf-9c07-37edb8e72e6}	-	LocalSystem	N/A	{086B6188-FDC7-406C-9AC7-C9B32B6E7716}
+-	LocalSystem	-	False	2026-12-10 00:14:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:14:32.000000 UTC	WindowsNotificationFacility	WNF state 7510bca33e0b8441	ComHandler	{f3a219c3-2698-4cbf-9c07-37edb8e72e6}	-	LocalSystem	N/A	{086B6188-FDC7-406C-9AC7-C9B32B6E7716}
+-	LocalSystem	-	False	2026-12-10 00:14:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:14:32.000000 UTC	Time	-	ComHandler	{f3a219c3-2698-4cbf-9c07-37edb8e72e6}	-	LocalSystem	N/A	{086B6188-FDC7-406C-9AC7-C9B32B6E7716}
+-	Users	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7540bca338038113	ComHandler	{9c5dd34-9d-40fa-bcb9-165ad0c15d4}	-	Users	N/A	{08A7C833-97D1-4AA3-A545-586BCD551F3E}
+.NET Framework NGEN v4.0.30319	Author	-	-	2026-12-10 21:00:51.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:57.000000 UTC	-	-	ComHandler	{84f0fae1-c27b-4f6f-807b-28cf6f96287d}	/RuntimeWide	Author	N/A	{09B75BFE-4FDF-47B3-A7FD-899A092F9899}
+Data Integrity Check And Scan	LocalSystem	-	False	-	2026-12-09 20:46:40.000000 UTC	-	Time	-	ComHandler	{dcfd3ea8-d960-4719-8206-490ae315f94f}	-	LocalSystem	N/A	{0A18F0F5-0A91-4636-A2B5-0D88BFC4B1C3}
+Data Integrity Check And Scan	LocalSystem	-	False	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	ComHandler	{dcfd3ea8-d960-4719-8206-490ae315f94f}	-	LocalSystem	N/A	{0A18F0F5-0A91-4636-A2B5-0D88BFC4B1C3}
+-	LocalSystem	-	-	-	2026-12-07 20:46:40.000000 UTC	-	-	-	ComHandler	{297ee78c-ba95-4e94-81d3-d6e7f089c7b5}	-	LocalSystem	N/A	{0A3D2698-8228-462D-A139-FA1DD68CE37D}
+-	LocalSystem	-	True	2026-12-10 05:12:35.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 05:12:41.000000 UTC	WindowsNotificationFacility	WNF state 7524bca33e06830d	Exe	%systemroot%\system32\usoclient.exe	StartWork	LocalSystem	-	{0AF6A994-1B3A-4B10-B485-9753CE6DF6A4}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{0C9E24B1-FA69-4154-B7F3-041454657229}
+-	Users	-	True	2026-12-09 05:07:53.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 05:08:03.000000 UTC	WindowsNotificationFacility	WNF state 7518bca324009615	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	PenSyncDataAvailable	Users	N/A	{0F0A9C8D-566D-411A-9154-E8AE707048EC}
+-	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7518bca33a19870f	Exe	%windir%\system32\ProvTool.exe	/turn 7 /source CellStateChangeTask	LocalSystem	-	{0F79111A-3C39-48C3-9A5E-B9BD89E8D385}
+RegisterDevicePeriodic24	System	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Time	-	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -Periodic	System	N/A	{0F9B213A-8671-4C1E-A5C7-A9E22E67FEE9}
+-	System	-	-	-	2026-12-09 20:46:40.000000 UTC	-	-	-	-	-	-	System	-	{1577E872-F23F-41CA-9935-97CC72D6A015}
+MicrosoftEdgeUpdateTaskMachineCore{FDA87274-1552-4FAA-A560-5833C8A7F9E1}	Author	-	True	2026-12-11 02:24:47.000000 UTC	2026-12-09 20:47:24.000000 UTC	2026-12-11 02:24:47.000000 UTC	Logon	Logon trigger	Exe	C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe	/c	Author	-	{169AEA0A-3B17-4FB8-B9C2-171B62450A23}
+MicrosoftEdgeUpdateTaskMachineCore{FDA87274-1552-4FAA-A560-5833C8A7F9E1}	Author	-	True	2026-12-11 02:24:47.000000 UTC	2026-12-09 20:47:24.000000 UTC	2026-12-11 02:24:47.000000 UTC	Time	-	Exe	C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe	/c	Author	-	{169AEA0A-3B17-4FB8-B9C2-171B62450A23}
+-	LocalSystem	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:35.000000 UTC	-	-	-	-	-	LocalSystem	-	{1734B5C2-376F-40C4-9E48-E0284BFF7450}
+-	LocalSystem	-	True	2026-12-10 05:08:13.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 00:08:43.000000 UTC	Logon	Logon trigger	Exe	%windir%\system32\ProvTool.exe	/turn 5 /source LogonIdleTask	LocalSystem	-	{17C2E7E1-51B3-4F45-8EA8-3D8334DB66CF}
+-	Users	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7548bca324009615	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	RemoteTouchpadSyncDataAvailable	Users	N/A	{1925138F-2DD7-44C1-BF75-B0C0E7CFF636}
+-	AllUsers	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Time	-	ComHandler	{cf2cf428-325b-48d3-8ca8-7633e36e5a32}	-	AllUsers	N/A	{1A8080D1-F23D-4CF3-9F59-A4578B9D9E19}
+-	AllUsers	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Logon	Logon trigger	ComHandler	{cf2cf428-325b-48d3-8ca8-7633e36e5a32}	-	AllUsers	N/A	{1A8080D1-F23D-4CF3-9F59-A4578B9D9E19}
+Device User	Users	-	True	2026-12-10 05:10:13.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 05:10:14.000000 UTC	Logon	Logon trigger	Exe	%windir%\system32\devicecensus.exe	UserCxt	Users	-	{1AC60082-C248-420C-9CBC-FCD612BDA90F}
+-	AllUsers	-	-	-	2026-12-03 20:46:41.000000 UTC	-	-	-	ComHandler	{6ee41d75-d091-4fb7-9ad5-18760dd25d4}	-	AllUsers	N/A	{1BB0D96F-FE54-4513-83CD-11E459FFDAF0}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7510bca3381b9541	Exe	%windir%\System32\MLEngineStub.exe	HandleUusFailoverEvaluationSignalFromWnf	LocalSystem	-	{1BCD663C-CB9E-458B-9FA0-C15BADB62C49}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7520bca324009615	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	TouchpadSyncDataAvailable	Users	N/A	{1C380E13-774D-4584-B814-AE866BC93B8F}
+-	Group	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:53:03.000000 UTC	Logon	Logon trigger	ComHandler	{2dea658f-54c1-4227-af9b-260ab5fc3543}	-	Group	N/A	{1C88B08F-C544-4B23-869D-D5050316AC18}
+-	AllUsers	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:33.000000 UTC	-	-	ComHandler	{77646a68-ad14-4d53-897d-7be4dde5f929}	-	AllUsers	N/A	{1D65E5D8-2D83-4025-B8B3-0FC2192972B2}
+Data Integrity Scan	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	ComHandler	{dcfd3ea8-d960-4719-8206-490ae315f94f}	-Manual	LocalSystem	N/A	{1EA5FD1B-E4CF-4471-A78C-2FF0BFD6554F}
+RegisterDeviceProtectionStateChanged	System	-	True	2026-12-11 06:07:19.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-11 06:07:21.000000 UTC	WindowsNotificationFacility	WNF state 7540bea33e06830d	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -ProtectionStateChanged -FreeNetworkOnly	System	N/A	{222B1E40-DFB7-4001-B965-BB6BFDB425F9}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca32c0d8e0a	Exe	%windir%\system32\bcdboot.exe	%windir% /sysrepair	LocalSystem	-	{2273CC53-20C0-46E1-87CE-1DA662FDABDB}
+Metadata Refresh	Users	-	-	-	2026-11-29 20:46:41.000000 UTC	-	-	-	ComHandler	{23c1f3cf-c110-4512-aca9-7b6174ece888}	-	Users	N/A	{23713248-F0F1-436C-9DFF-BABCB2879EFC}
+-	InteractiveUsers	-	True	2026-12-11 04:58:30.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:58:30.000000 UTC	WindowsNotificationFacility	WNF state f510bca32a1e890d	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	USER	InteractiveUsers	N/A	{24D897BB-FCA1-4D52-B199-9254D8D47895}
+-	InteractiveUsers	-	True	2026-12-11 04:58:30.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:58:30.000000 UTC	Logon	Logon trigger	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	USER	InteractiveUsers	N/A	{24D897BB-FCA1-4D52-B199-9254D8D47895}
+-	InteractiveUsers	-	True	2026-12-11 04:58:30.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:58:30.000000 UTC	Logon	Logon trigger	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	USER	InteractiveUsers	N/A	{24D897BB-FCA1-4D52-B199-9254D8D47895}
+-	InteractiveUsers	-	True	2026-12-11 04:58:30.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:58:30.000000 UTC	Event	Event trigger: Subscription: <QueryList><Query Id="0" Path="Microsoft-Windows-User Device Registration/Admin"><Select Path="Microsoft-Windows-User Device Registration/Admin">*[System[Provider[@Name='Microsoft-Windows-User Device Registration'] and EventID=300]]</Select></Query></QueryList>, Queries: []	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	USER	InteractiveUsers	N/A	{24D897BB-FCA1-4D52-B199-9254D8D47895}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{ba677074-762c-444b-94c8-8c83f93f6605}	-	LocalSystem	N/A	{25D10847-F3F9-4477-8F94-B56D3179716D}
+SetupRecoveryDataTask	System	-	True	2026-12-10 05:08:13.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 05:08:16.000000 UTC	Time	-	ComHandler	{717aa9c3-17e5-483b-81cc-8e27ed927763}	-	System	N/A	{29DD8615-452C-4108-A8CD-9E47EFE5A66A}
+-	Author	-	-	-	2026-12-03 20:46:41.000000 UTC	-	-	-	-	-	-	Author	-	{2A17D950-8899-44EB-89E5-405C0B59D9C2}
+-	InteractiveUsers	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	Session	Unknown	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	KEYROAMING	InteractiveUsers	N/A	{2A8B3A75-27C9-41C5-935E-5B4575E6E059}
+-	InteractiveUsers	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	Session	Unknown	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	KEYROAMING	InteractiveUsers	N/A	{2A8B3A75-27C9-41C5-935E-5B4575E6E059}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7578bca33a078008	-	-	-	Users	-	{2C0B586A-AC15-4863-A89E-664DEF94EC3F}
+Schedule Scan	Author	-	True	2026-12-11 06:14:46.000000 UTC	2026-12-09 04:50:00.000000 UTC	2026-12-11 06:14:48.000000 UTC	Time	-	Exe	%systemroot%\system32\usoclient.exe	StartScan	Author	-	{2D1C0D88-A87B-4981-AB15-E34E39A85F99}
+-	AllUsers	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:36.000000 UTC	-	-	-	-	-	AllUsers	-	{2D5F15D5-9A58-444A-B969-DE789BD44978}
+-	LocalSystem	-	True	2026-12-10 05:41:26.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 05:41:27.000000 UTC	Boot	Boot trigger	Exe	%windir%\system32\rundll32.exe	/d acproxy.dll,PerformAutochkOperations	LocalSystem	-	{30E6DB3D-C3AA-44DA-8E88-9DB52D84975E}
+-	System	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	ComHandler	{752073a1-23f2-4396-85f0-8fdb879ed0ed}	-	System	N/A	{3103A74F-970C-4D84-A348-24D2450F72A3}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca32a1e890d	ComHandler	{60400283-b242-4fa8-8c25-caf695b88209}	-	LocalSystem	N/A	{32223710-817E-4F06-B592-FC3E9148C7B6}
+-	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	ComHandler	{6f58f65f-ec0e-4aca-99fe-fc5a1a25e4be}	Uninstall	LocalSystem	N/A	{3268D6FE-574B-44F4-816D-BBDCA47D058E}
+-	System	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:40.000000 UTC	-	-	ComHandler	{ab2a519b-3b0-43ce-940a-a73df850b49a}	-	System	N/A	{32B4915D-E6EF-432D-BD9C-D3FE6F9B3A69}
+-	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	Exe	%windir%\system32\MdmDiagnosticsTool.exe	/clean	LocalSystem	-	{33633593-08C9-463E-B57F-0DABB42098C5}
+-	LocalSystem	-	True	2026-12-10 04:57:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 04:58:23.000000 UTC	WindowsNotificationFacility	WNF state 7510bca32c0f8241	ComHandler	{c662d912-e4d6-44a3-89a0-20550514951d}	DeviceUpdate	LocalSystem	N/A	{34302CB6-1B34-4AC0-B652-672CDD164780}
+-	LocalSystem	-	True	2026-12-11 05:03:32.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-11 05:03:32.000000 UTC	Time	-	Exe	%windir%\system32\sc.exe	start pushtoinstall registration	LocalSystem	-	{3548F463-83A3-4EB8-9180-933F96D15F52}
+-	LocalSystem	-	True	2026-12-11 05:03:32.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-11 05:03:32.000000 UTC	WindowsNotificationFacility	WNF state 750cbca3290b9641	Exe	%windir%\system32\sc.exe	start pushtoinstall registration	LocalSystem	-	{3548F463-83A3-4EB8-9180-933F96D15F52}
+-	LocalAdmin	-	-	-	2026-12-04 20:46:41.000000 UTC	-	-	-	ComHandler	{89d1d0c2-a3cf-490c-abe3-b86cde34b047}	VerifyWinRE	LocalAdmin	N/A	{35F07B74-3228-49B0-AFAA-1AAA5AD480A7}
+-	NetworkService	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{b9033e87-33cf-4d77-bc9b-895afbba72e4}	-	NetworkService	N/A	{3618F5DB-17E6-4B70-BD4A-D3F82EC3B63E}
+-	LocalSystem	-	-	-	2026-12-05 20:46:41.000000 UTC	-	-	-	Exe	%windir%\system32\rundll32.exe	dfdts.dll,DfdGetDefaultPolicyAndSMART	LocalSystem	-	{36A1CD88-920A-4A62-BEF3-68538A8ACF6B}
+EDP Policy Manager	LocalService	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7588bca328009213	ComHandler	{deca92e0-af85-439e-9204-86679978da08}	EdpPolicyManager	LocalService	N/A	{37077CCA-5981-49D0-8EAD-5A328E208C61}
+EDP Policy Manager	LocalService	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 75e0bca328009213	ComHandler	{deca92e0-af85-439e-9204-86679978da08}	EdpPolicyManager	LocalService	N/A	{37077CCA-5981-49D0-8EAD-5A328E208C61}
+-	LocalSystem	-	-	-	2026-10-23 20:46:41.000000 UTC	-	-	-	ComHandler	{f50e9363-6bc8-4dc5-8cab-7d9f8c1b81b4}	-	LocalSystem	N/A	{375DB465-3944-4E16-BF5E-08B74022FCD9}
+-	LocalSystem	-	True	2026-12-11 04:57:42.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:57:42.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32a1e890d	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	SYSTEM	LocalSystem	N/A	{3821ECEF-67ED-4990-95B6-50C6DF64719D}
+-	LocalSystem	-	True	2026-12-11 04:57:42.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:57:42.000000 UTC	Logon	Logon trigger	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	SYSTEM	LocalSystem	N/A	{3821ECEF-67ED-4990-95B6-50C6DF64719D}
+-	LocalSystem	-	True	2026-12-11 04:57:42.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:57:42.000000 UTC	Boot	Boot trigger	ComHandler	{58fb76b9-ac85-4e55-ac04-427593b1d060}	SYSTEM	LocalSystem	N/A	{3821ECEF-67ED-4990-95B6-50C6DF64719D}
+-	LocalService	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	ComHandler	{89917b7c-a1a6-11df-8bf6-18a90531a85a}	-	LocalService	N/A	{385EB27E-5315-4FC5-8EF9-ED1851D7A49C}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca33d0f8f41	ComHandler	{3ecee215-83f5-4123-a592-74f1fe4c3d59}	SYNC_PEN_SETTINGS	Users	N/A	{386A631A-CAE3-48DE-ACFE-3137D4CD1C61}
+-	LocalSystem	-	True	2026-12-11 05:02:32.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 05:02:36.000000 UTC	Boot	Boot trigger	ComHandler	{5014b7c8-934e-4262-9816-887fa745a6c4}	SBServicing	LocalSystem	N/A	{3E4DE9A3-A6C1-43CA-8B19-DA0F0FD7CF05}
+-	System	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca33a089541	ComHandler	{c844c79d-aed8-4dce-ab25-4d359bed84f8}	$(Arg0)	System	N/A	{3F29C71B-509E-45C9-B4B0-CC08875EA007}
+-	Author	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{2ae64751-b728-4d6b-97a0-b2da2e7d2a3b}	-	Author	N/A	{415F663F-83FD-4AAB-9E0C-70793DF9DF7B}
+UsageDataReceiver	-	-	-	2026-12-11 08:01:29.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-11 08:01:30.000000 UTC	-	-	ComHandler	{d4c0420f-76bd-4f66-a91f-918a93abebeb}	-	LocalSystem	N/A	{42EE522B-556D-4D15-9E6D-5681135036DB}
+Windows Defender Cache Maintenance	LocalSystem	-	-	2026-12-11 05:29:30.000000 UTC	2026-12-09 05:07:09.000000 UTC	2026-12-11 05:30:25.000000 UTC	-	-	Exe	C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe	-IdleTask -TaskName WdCacheMaintenance	LocalSystem	-	{44932524-C0BE-4FD3-B00C-66C9CC81ABE0}
+-	InteractiveUsers	-	True	2026-12-10 17:11:40.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 17:11:40.000000 UTC	WindowsNotificationFacility	WNF state 7508bca3380dc641	ComHandler	{82aa0895-198a-4c1b-b2d1-c16894218afb}	-	InteractiveUsers	N/A	{46A383B2-7130-4ECE-9E36-52C2747EFEA4}
+-	InteractiveUsers	-	True	2026-12-10 17:11:40.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 17:11:40.000000 UTC	Time	-	ComHandler	{82aa0895-198a-4c1b-b2d1-c16894218afb}	-	InteractiveUsers	N/A	{46A383B2-7130-4ECE-9E36-52C2747EFEA4}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{46C68EA4-F9F7-40E2-84D3-FCE5F3AEBE31}
+-	AllUsers	-	True	2026-12-10 06:41:15.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-09 06:03:16.000000 UTC	WindowsNotificationFacility	WNF state 7524bca33e06830d	ComHandler	{7f019157-5c8-473f-8664-2ba04a090dc8}	-	AllUsers	N/A	{497E1A38-F975-4158-A775-2A3EB053F644}
+-	LocalSystem	-	True	2026-12-10 06:41:13.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:41:32.000000 UTC	WindowsNotificationFacility	WNF state 7550bca3391e8b41	ComHandler	{5014b7c8-934e-4262-9816-887fa745a6c4}	TpmPreAttestationHealthCheck	LocalSystem	N/A	{4994C757-BD92-4BBC-9D12-8CFE163DE3EA}
+-	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:35.000000 UTC	Logon	Logon trigger	-	-	-	LocalSystem	-	{4C15DAD2-FCFA-40CF-8C21-3E6BB41CB2AC}
+ResolutionHost	Users	-	-	2026-12-10 03:25:43.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 04:53:01.000000 UTC	-	-	ComHandler	{900be39d-6be8-461a-bc4d-b0fa71f5ecb1}	-	Users	N/A	{4C63A334-2548-434D-8B00-16514798798F}
+UsageDataFlushing	LocalSystem	-	True	2026-12-10 05:08:21.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 05:08:21.000000 UTC	WindowsNotificationFacility	WNF state 752cbca33a078a41	ComHandler	{99efdad1-f11-4a6b-a702-4e1c37d1a3ef}	-	LocalSystem	N/A	{4D71BB8D-4476-490C-9799-62A99E15B15C}
+UsageDataFlushing	LocalSystem	-	True	2026-12-10 05:08:21.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 05:08:21.000000 UTC	WindowsNotificationFacility	WNF state 7544bca33a078a41	ComHandler	{99efdad1-f11-4a6b-a702-4e1c37d1a3ef}	-	LocalSystem	N/A	{4D71BB8D-4476-490C-9799-62A99E15B15C}
+UsageDataFlushing	LocalSystem	-	True	2026-12-10 05:08:21.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 05:08:21.000000 UTC	WindowsNotificationFacility	WNF state 7574bca33a078a41	ComHandler	{99efdad1-f11-4a6b-a702-4e1c37d1a3ef}	-	LocalSystem	N/A	{4D71BB8D-4476-490C-9799-62A99E15B15C}
+-	LocalSystem	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:36.000000 UTC	-	-	-	-	-	LocalSystem	-	{4D8B7A8B-0E1C-45A9-8A64-27E4DFD546BE}
+UpdateLibrary	AuthenticatedUsers	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Event	Event trigger: Subscription: <QueryList>
+              <Query
+                  Id="0"
+                  Path="System"
+                  >
+                <Select Path="System">*[System[Provider[@Name='Microsoft-Windows-WMPNSS-Service'] and (EventID=14210)]]</Select>
+              </Query>
+            </QueryList>, Queries: []	-	-	-	AuthenticatedUsers	-	{4FB54063-514E-4D8C-A88C-9A902206ECF4}
+-	InteractiveUsers	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{c56f065e-de49-4e42-be7c-305c45609d25}	-	InteractiveUsers	N/A	{5297A9C1-50B4-4FAF-B986-96493046DA3F}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 75f0bea33e06830d	ComHandler	{b4bcfa6f-948d-46b8-bf27-e8b1117e23b3}	-	Users	N/A	{52E42547-8DD6-4C55-9CF1-639CD5769E7F}
+OneDrive Standalone Update Task-S-1-12-1-3049618166-1246205823-3292919724-2872787643	Author	-	True	2026-12-11 05:35:15.000000 UTC	2026-12-09 05:10:20.000000 UTC	2026-12-11 05:43:12.000000 UTC	Time	-	-	-	-	Author	-	{53018516-A51F-41B6-AC34-1448E6AF88C0}
+-	AllUsers	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:32.000000 UTC	-	-	ComHandler	{ddafaea2-8842-4e96-bade-d44a8d676fdb}	-	AllUsers	N/A	{53F72FF9-4DB7-4FAB-BB8A-A635EB34E10F}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{55D596C4-8DF2-46C8-9EB2-715BD937699F}
+-	LocalSystem	-	-	-	2026-11-13 20:46:41.000000 UTC	-	-	-	ComHandler	{5014b7c8-934e-4262-9816-887fa745a6c4}	PiSqmTasks	LocalSystem	N/A	{59C56D9E-7FF4-4775-B3DC-6339D3A0D307}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7560bca3280a9641	ComHandler	{61bcd1b9-340c-40ec-9d41-d7f1c0632f05}	MissingCredentials	Users	N/A	{5B059E26-35C9-42E7-A9B2-80B5AFFE86B7}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7518bca323028741	Exe	%SystemRoot%\System32\WiFiTask.exe	nla	Users	-	{5B35F89B-B670-40F3-8121-E0D9D51579A6}
+Schedule Maintenance Work	Author	-	-	-	2026-12-09 04:49:59.000000 UTC	-	-	-	Exe	%systemroot%\system32\usoclient.exe	StartMaintenanceWork	Author	-	{5BB06A8A-B534-48E2-909F-C89CA1B95961}
+SpaceAgentTask	LocalSystem	-	False	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	-	-	-	LocalSystem	-	{5D30627B-A7A3-4C57-9B4D-05976FBC73CF}
+SpaceAgentTask	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca33e1e8702	-	-	-	LocalSystem	-	{5D30627B-A7A3-4C57-9B4D-05976FBC73CF}
+RegisterDevicePolicyChange	System	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7548bca321078541	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -SettingChange	System	N/A	{5D3FCEA5-5A78-46A1-9AE7-582AEBFE47AF}
+RegisterDevicePolicyChange	System	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca32a1e890d	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -SettingChange	System	N/A	{5D3FCEA5-5A78-46A1-9AE7-582AEBFE47AF}
+OneDrive Reporting Task-S-1-12-1-3049618166-1246205823-3292919724-2872787643	Author	-	True	2026-12-11 06:10:22.000000 UTC	2026-12-09 05:09:22.000000 UTC	2026-12-11 06:15:22.000000 UTC	Time	-	Exe	%localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe	/reporting	Author	-	{5DD234CA-F034-4939-8E3A-8EC8DFC216A6}
+SvcRestartTaskLogon	InteractiveUser	-	True	2026-12-09 04:49:27.000000 UTC	2026-12-09 20:46:40.000000 UTC	-	Logon	Logon trigger	ComHandler	{b1aebb5d-ead9-4476-b375-9c3ed9f32afc}	logon	InteractiveUser	N/A	{5FFBF5D5-77BD-42D7-A505-01FCE106375A}
+-	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	Exe	%windir%\system32\compattelrunner.exe	-m:aeinv.dll -f:UpdateSoftwareInventoryW invsvc	LocalSystem	-	{61012F9B-FFD6-4E36-BD45-42CE5AC83FC1}
+-	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	Exe	%windir%\system32\compattelrunner.exe	-m:appraiser.dll -f:DoScheduledTelemetryRun	LocalSystem	-	{61012F9B-FFD6-4E36-BD45-42CE5AC83FC1}
+-	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	Exe	%windir%\system32\compattelrunner.exe	-m:aemarebackup.dll -f:BackupMareData	LocalSystem	-	{61012F9B-FFD6-4E36-BD45-42CE5AC83FC1}
+-	LocalSystem	-	-	-	2026-12-06 20:46:41.000000 UTC	-	-	-	ComHandler	{e984d939-e00-4dd9-ac3a-7aca04745521}	-	LocalSystem	N/A	{61014571-FEE0-459A-99D6-DE84F00D0DF9}
+-	Users	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:31.000000 UTC	-	-	ComHandler	{79f8e185-4e45-4b74-8182-2aa430661e4}	-	Users	N/A	{623E8262-63F5-4D54-B90B-09D21A347C4B}
+-	AnyUser	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:53:03.000000 UTC	Logon	Logon trigger	ComHandler	{358b920-ac7-461f-98f4-58e32cd89148}	-	AnyUser	N/A	{624E1293-9271-4BE0-B2E5-41A4A5154081}
+-	LocalAdmin	-	-	-	2026-11-19 20:46:41.000000 UTC	-	-	-	ComHandler	{8168e74a-b39f-46d8-adcd-7bed477b80a3}	Time	LocalAdmin	N/A	{639D3B00-6883-430C-BD85-F3454610CD59}
+OneDrive Startup Task-S-1-12-1-3049618166-1246205823-3292919724-2872787643	Author	-	True	2026-12-10 05:08:29.000000 UTC	2026-12-09 05:09:22.000000 UTC	2026-12-10 05:08:44.000000 UTC	Logon	WIN\mz298: S-1-12-1-3049618166-1246205823-3292919724-2872787643 (SidType.Unknown)	Exe	C:\Users\mz298\AppData\Local\Microsoft\OneDrive\26.213.1101.0009\OneDriveLauncher.exe	/startInstances	Author	-	{65493F66-9FE3-4875-A968-C55CCA3CD2AD}
+-	LocalSystem	-	False	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	Exe	%SystemRoot%\system32\ClipUp.exe	-p -s -o	LocalSystem	-	{663DC9C2-27C5-406B-AC21-14E3725608CB}
+Windows Defender Cleanup	LocalSystem	-	-	2026-12-11 05:29:30.000000 UTC	2026-12-09 05:07:09.000000 UTC	2026-12-11 05:30:25.000000 UTC	-	-	Exe	C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe	-IdleTask -TaskName WdCleanup	LocalSystem	-	{6701AF85-DC99-4243-9385-84D0EB51A4C2}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7518bca33a19870f	ComHandler	{85eda12-cf4a-4944-8222-8adcade137cb}	-	LocalSystem	N/A	{67121E94-8B59-4246-A2CE-D5C90ED9C316}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca33a19870f	ComHandler	{85eda12-cf4a-4944-8222-8adcade137cb}	-	LocalSystem	N/A	{67121E94-8B59-4246-A2CE-D5C90ED9C316}
+HandleCommand	System	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7520bda33e06830d	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-HandleCommand	System	N/A	{68766063-A2C4-4B25-ABBD-0F2131DFA45C}
+CleanupOfflineContent	LocalSystem	-	True	-	2026-12-09 05:02:01.000000 UTC	-	Time	-	ComHandler	{61f77d5e-afe9-400b-a5e6-e9e80fc8e601}	-	LocalSystem	N/A	{6923E11C-12AA-472C-A081-A9367B3B785F}
+IntegrityCheck	System	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-IntegrityCheck	System	N/A	{69268C01-9811-426E-8087-4433A05BF16B}
+-	InteractiveUsers	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{8abce260-32b6-476c-ae13-b34d0c91292d}	-	InteractiveUsers	N/A	{694CFE9E-EF92-4F44-880A-613DBB5A32F1}
+spawn	Author	-	True	-	2026-12-11 08:00:09.000000 UTC	-	Time	-	-	-	-	Author	-	{69D5BCFB-5B15-4DE5-80B4-ECD9766C2111}
+-	LocalSystem	-	True	2026-12-09 21:54:27.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 21:54:28.000000 UTC	Logon	Logon trigger	Exe	%windir%\system32\rundll32.exe	%windir%\system32\AppxDeploymentClient.dll,AppxPreStageCleanupRunTask	LocalSystem	-	{6B00C177-C019-4C00-B0B6-C74E993BC9AA}
+-	LocalSystem	-	True	2026-12-10 17:35:13.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 17:35:13.000000 UTC	WindowsNotificationFacility	WNF state 7570bca33e0b8441	ComHandler	{251e5b1f-e370-4e12-b5bd-b7ad2a8ee810}	-	LocalSystem	N/A	{6B549F30-9F73-486A-9FFB-D9A4B9B0B516}
+-	LocalSystem	-	True	2026-12-10 17:35:13.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 17:35:13.000000 UTC	Time	-	ComHandler	{251e5b1f-e370-4e12-b5bd-b7ad2a8ee810}	-	LocalSystem	N/A	{6B549F30-9F73-486A-9FFB-D9A4B9B0B516}
+InputSettingsRestoreDataAvailable	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 75f0bea33e06830d	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	InputSettingsRestoreDataAvailable	Users	N/A	{6BE2E7D5-875D-407E-B725-74F502779821}
+-	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	Exe	sc.exe	config upnphost start= auto	LocalSystem	-	{6CA8B686-3177-4FF3-86AB-EA5ECCAE64E3}
+ScheduledDefrag	LocalSystem	-	-	-	2026-12-03 05:13:36.000000 UTC	-	-	-	Exe	%windir%\system32\defrag.exe	-c -h -o -$	LocalSystem	-	{6CB66B97-73B1-4DEC-88DA-762B16125EA6}
+-	AnyUser	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:29.000000 UTC	Logon	Logon trigger	ComHandler	{1575cfe-9a55-4003-a5e1-f38d1ebdcbe1}	-	AnyUser	N/A	{6E2FF6C7-5CB1-44F3-B28F-54ED797AC95B}
+Account Cleanup	Author	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	ComHandler	{7750564d-d61c-4557-8a9d-7df56bdcff96}	-	Author	N/A	{6E9522D4-5ECB-478B-90ED-91561B8D4524}
+QueueReporting	LocalSystem	-	True	2026-12-11 04:59:12.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:59:12.000000 UTC	Boot	Boot trigger	Exe	%windir%\system32\wermgr.exe	-upload	LocalSystem	-	{6FD85B93-7A13-4DCA-B793-1D7D18FEAC39}
+QueueReporting	LocalSystem	-	True	2026-12-11 04:59:12.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:59:12.000000 UTC	WindowsNotificationFacility	WNF state 7510bca33a0b9441	Exe	%windir%\system32\wermgr.exe	-upload	LocalSystem	-	{6FD85B93-7A13-4DCA-B793-1D7D18FEAC39}
+QueueReporting	LocalSystem	-	True	2026-12-11 04:59:12.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:59:12.000000 UTC	WindowsNotificationFacility	WNF state 7510bca33e0b8441	Exe	%windir%\system32\wermgr.exe	-upload	LocalSystem	-	{6FD85B93-7A13-4DCA-B793-1D7D18FEAC39}
+QueueReporting	LocalSystem	-	True	2026-12-11 04:59:12.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:59:12.000000 UTC	WindowsNotificationFacility	WNF state 7508bca3380c960c	Exe	%windir%\system32\wermgr.exe	-upload	LocalSystem	-	{6FD85B93-7A13-4DCA-B793-1D7D18FEAC39}
+QueueReporting	LocalSystem	-	True	2026-12-11 04:59:12.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 04:59:12.000000 UTC	Time	-	Exe	%windir%\system32\wermgr.exe	-upload	LocalSystem	-	{6FD85B93-7A13-4DCA-B793-1D7D18FEAC39}
+BfeOnServiceStartTypeChange	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Event	Event trigger: Subscription: <QueryList><Query Id="0" Path="System"><Select Path="System">*/System/Provider[@Name='Service Control Manager'] and */System/EventID='7040' and */EventData/Data[@Name='param4']='BFE'</Select></Query></QueryList>, Queries: []	Exe	%windir%\system32\rundll32.exe	bfe.dll,BfeOnServiceStartTypeChange	LocalSystem	-	{70EA4628-714E-4EA6-A8A7-FA417104A9CA}
+Report policies	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:35.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32a1e890d	Exe	%systemroot%\system32\usoclient.exe	ReportPolicies	LocalSystem	-	{716221D7-A8E5-404D-A31B-CB18356971EF}
+Report policies	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:35.000000 UTC	WindowsNotificationFacility	WNF state 7548bca328009213	Exe	%systemroot%\system32\usoclient.exe	ReportPolicies	LocalSystem	-	{716221D7-A8E5-404D-A31B-CB18356971EF}
+Report policies	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:35.000000 UTC	WindowsNotificationFacility	WNF state 7578bca3381d8941	Exe	%systemroot%\system32\usoclient.exe	ReportPolicies	LocalSystem	-	{716221D7-A8E5-404D-A31B-CB18356971EF}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{72242617-4783-4FB8-A5CF-51FA4B2C1B76}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7540bca32b188341	ComHandler	{61bcd1b9-340c-40ec-9d41-d7f1c0632f05}	BitLockerPolicy	Users	N/A	{730947A5-753E-4D67-8F64-4AC1FEA62B46}
+-	$creator	-	-	-	2026-12-07 20:46:41.000000 UTC	-	-	-	ComHandler	{a9a33436-678b-4c9c-a211-7cc38785e79d}	-	$creator	N/A	{731E952A-D01C-4D49-A37F-C8F1396F13B7}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{73EA68AF-816A-4184-9D0D-BD9F95777E69}
+-	LocalSystem	-	-	-	2026-12-09 20:46:41.000000 UTC	-	-	-	ComHandler	{d44377b8-1f2f-4faa-9c8e-6c4ad2928e47}	-	LocalSystem	N/A	{7793D1DA-8479-4F54-9C92-B8A43BDF293F}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{7862A909-D72D-4EB2-8452-A06B04092F1D}
+-	LocalSystem	-	True	2026-12-10 06:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 06:58:33.000000 UTC	Logon	Logon trigger	Exe	%windir%\system32\sc.exe	start pushtoinstall login	LocalSystem	-	{7C2CD749-684E-4523-BDB2-7D26BD1C81E7}
+-	AnyUser	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	ComHandler	{e0dcc2cc-3354-45f2-8914-519e07809082}	-	AnyUser	N/A	{7E1C90F9-B80A-4C08-BF80-A4BDFC382C9A}
+RegIdleBackup	LocalSystem	-	-	-	2026-12-04 20:46:41.000000 UTC	-	-	-	ComHandler	{ca767aa8-9157-4604-b64b-40747123d5f2}	-	LocalSystem	N/A	{81A02E60-1890-47D6-AA36-4416EDF073FE}
+-	InteractiveUsers	-	True	2026-12-11 07:46:00.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 07:46:05.000000 UTC	WindowsNotificationFacility	WNF state 7518bca32a028903	ComHandler	{10d62541-90d0-42fe-848c-dbc1ac42eda}	SyncFromCloud	InteractiveUsers	N/A	{824A786C-8D14-4BD5-AE7C-61CCDB4CEEFE}
+-	InteractiveUsers	-	True	2026-12-11 07:46:00.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 07:46:05.000000 UTC	Logon	Logon trigger	ComHandler	{10d62541-90d0-42fe-848c-dbc1ac42eda}	SyncFromCloud	InteractiveUsers	N/A	{824A786C-8D14-4BD5-AE7C-61CCDB4CEEFE}
+-	AnyUser	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:31.000000 UTC	-	-	ComHandler	{e0dcc2cc-3354-45f2-8914-519e07809082}	-	AnyUser	N/A	{85B7E061-7DF6-4CD4-AB10-8B266B25D70E}
+-	LocalSystem	-	-	-	2026-12-06 20:46:41.000000 UTC	-	-	-	-	-	-	LocalSystem	-	{863CD78A-0758-4D73-9995-73195045DAEE}
+-	LocalSystem	-	True	-	2026-12-09 20:46:41.000000 UTC	-	Time	-	Exe	%windir%\system32\defrag.exe	-c -h -g -# -m 8 -i 13500	LocalSystem	-	{8937A0CF-1957-42EF-BC56-4A45225A53CB}
+-	LocalSystem	-	-	-	2026-12-07 20:46:41.000000 UTC	-	-	-	-	-	-	LocalSystem	-	{8974D66A-7871-4688-9C1C-161573A419A4}
+-	Users	-	True	-	2026-12-09 20:46:41.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca3280a9341	-	-	-	Users	-	{89CB1F37-7249-46BB-8136-2A842FD64BCE}
+PITRTask	-	-	-	-	-	-	-	-	-	-	-	-	-	{8B0A585B-8D00-4B0F-9180-0992E8A9A257}
+-	LocalSystem	-	-	2026-12-11 05:29:24.000000 UTC	2026-12-09 05:07:09.000000 UTC	2026-12-11 05:33:07.000000 UTC	-	-	Exe	C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe	Scan -ScheduleJob -ScanTrigger 55 -IdleScheduledJob	LocalSystem	-	{8EC798C5-B6E8-45FF-8AFF-29A89BA72CE5}
+-	LocalSystem	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32c079e41	ComHandler	{be6820d-b667-4cb6-931b-c153a77da895}	-	LocalSystem	N/A	{930200B6-EC4A-46E5-B393-EFCC1E61C348}
+-	LocalSystem	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32c0f8241	ComHandler	{be6820d-b667-4cb6-931b-c153a77da895}	-	LocalSystem	N/A	{930200B6-EC4A-46E5-B393-EFCC1E61C348}
+-	LocalSystem	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	WindowsNotificationFacility	WNF state 7528bca32c079e41	ComHandler	{be6820d-b667-4cb6-931b-c153a77da895}	-	LocalSystem	N/A	{930200B6-EC4A-46E5-B393-EFCC1E61C348}
+-	LocalSystem	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	WindowsNotificationFacility	WNF state 7510bca338038113	ComHandler	{be6820d-b667-4cb6-931b-c153a77da895}	-	LocalSystem	N/A	{930200B6-EC4A-46E5-B393-EFCC1E61C348}
+-	LocalSystem	-	True	2026-12-10 06:45:36.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 06:45:37.000000 UTC	Session	Unknown	ComHandler	{be6820d-b667-4cb6-931b-c153a77da895}	-	LocalSystem	N/A	{930200B6-EC4A-46E5-B393-EFCC1E61C348}
+SafeguardsReconciliation	LocalSystem	-	True	2026-12-10 21:00:41.000000 UTC	2026-12-09 20:46:41.000000 UTC	2026-12-10 21:00:44.000000 UTC	WindowsNotificationFacility	WNF state 7518bca32b0d890f	ComHandler	{b74b6a01-6fe5-452a-b06c-91bfa0e66902}	-	LocalSystem	N/A	{94C36895-B246-4B80-8853-D9688BD33220}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{95425085-1A14-4B85-9028-E50D0FC160B4}
+-	AllUsers	-	True	2026-12-09 21:21:29.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-09 21:21:30.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32c7c8741	-	-	-	AllUsers	-	{9C8F22F7-E6C2-403A-B779-9125A0AA4159}
+BootstrapUsageDataReporting	LocalSystem	-	True	2026-12-10 04:52:22.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 04:52:22.000000 UTC	Time	-	ComHandler	{d759c938-b375-41cb-a2a2-e6d866a767f4}	-	LocalSystem	N/A	{9F1A122B-3920-4092-8157-EBB3F49E5427}
+-	Users	-	True	-	-	-	WindowsNotificationFacility	WNF state 7548bca32b188341	-	-	-	-	-	{A00416EE-51A9-4A19-845A-5E6B88662E70}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca3291b950c	-	-	-	Users	-	{A4059604-7FC9-4F69-9ADD-7D66F2CD2A1F}
+-	InteractiveUsers	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Logon	Logon trigger	Exe	%SystemRoot%\System32\dsregcmd.exe	/checkrecovery	InteractiveUsers	-	{A47C623F-DBF2-42C4-887A-4BFE7AAAEC6D}
+-	InteractiveUsers	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Session	Unknown	Exe	%SystemRoot%\System32\dsregcmd.exe	/checkrecovery	InteractiveUsers	-	{A47C623F-DBF2-42C4-887A-4BFE7AAAEC6D}
+-	LocalSystem	-	-	2026-12-10 05:17:41.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 05:17:42.000000 UTC	-	-	Exe	%windir%\system32\rundll32.exe	sysmain.dll,PfSvWsSwapAssessmentTask	LocalSystem	-	{A49BC374-394E-43D1-A5A7-2B1EE849351E}
+Driver Recovery on Reboot	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	ComHandler	{452f6ddc-7930-4b57-8794-19cd7420241d}	-	LocalSystem	N/A	{A4D57029-16CE-4009-B67C-145BFD2C4F62}
+HandleWnsCommand	System	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7528bda33e06830d	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-WnsCommand	System	N/A	{A5B0F702-FE3C-4E59-9261-DF5381421B49}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{A6CC9955-DA1C-40A6-AADF-620FAF810BA6}
+Windows Defender Verification	LocalSystem	-	-	2026-12-11 05:29:30.000000 UTC	2026-12-09 05:07:09.000000 UTC	2026-12-11 05:30:25.000000 UTC	-	-	Exe	C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe	-IdleTask -TaskName WdVerification	LocalSystem	-	{AC2810E7-3C7D-45BD-9AC0-257856BF3730}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{B385CC07-5D33-4329-847E-1231807E3A1A}
+-	LocalService	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:36.000000 UTC	WindowsNotificationFacility	WNF state 7508bca339078b04	Exe	%windir%\system32\sc.exe	start w32time task_started	LocalService	-	{B4EC4778-2619-41D7-A0EF-A5558FFF1ADC}
+RegisterDeviceSettingChange	System	-	True	2026-12-09 04:49:22.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-09 04:49:26.000000 UTC	WindowsNotificationFacility	WNF state 75f8bca33e06830d	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -SettingChange -Full	System	N/A	{B63B8F61-C8B2-4891-A366-119945CAA236}
+RegisterDeviceSettingChange	System	-	True	2026-12-09 04:49:22.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-09 04:49:26.000000 UTC	WindowsNotificationFacility	WNF state 7520bca321078541	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -SettingChange -Full	System	N/A	{B63B8F61-C8B2-4891-A366-119945CAA236}
+-	LocalSystem	-	-	-	2026-12-07 20:46:42.000000 UTC	-	-	-	Exe	%windir%\system32\srtasks.exe	ExecuteScheduledSPPCreation	LocalSystem	-	{B757E9B6-9B2B-44AF-B8AD-2BBD5CFB1671}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 750cbca3290b9641	Exe	%windir%\system32\sdbinst.exe	-mm	LocalSystem	-	{B86F17B7-0298-4679-9BEA-3567E58A7D51}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7520bca33e1e8a15	Exe	%windir%\system32\sdbinst.exe	-mm	LocalSystem	-	{B86F17B7-0298-4679-9BEA-3567E58A7D51}
+-	AnyUser	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:43.000000 UTC	Logon	Logon trigger	ComHandler	{706b965a-8308-4cd4-9900-87c2d79c121b}	-	AnyUser	N/A	{B8AE930D-D1A3-4BE8-A42B-51308A375CB8}
+-	AnyUser	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:43.000000 UTC	Session	RemoteConnect	ComHandler	{706b965a-8308-4cd4-9900-87c2d79c121b}	-	AnyUser	N/A	{B8AE930D-D1A3-4BE8-A42B-51308A375CB8}
+-	AnyUser	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:43.000000 UTC	Session	ConsoleConnect	ComHandler	{706b965a-8308-4cd4-9900-87c2d79c121b}	-	AnyUser	N/A	{B8AE930D-D1A3-4BE8-A42B-51308A375CB8}
+-	LocalSystem	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:36.000000 UTC	-	-	Exe	%windir%\system32\rundll32.exe	%windir%\system32\CapabilityAccessManager.dll,CapabilityAccessManagerDoStoreMaintenance	LocalSystem	-	{B8DEC486-8231-41C5-9109-D7ACDA5A5692}
+-	Users	-	-	-	2026-12-09 20:46:42.000000 UTC	-	-	-	ComHandler	{855fec53-d2e4-4999-9e87-3414e9cf0ff4}	$(Arg0)	Users	N/A	{B9DBE743-6F45-488B-AF39-2CD4016D60A7}
+-	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	Exe	%windir%\system32\ProvTool.exe	/turn 5 /source ProvRetryTask	LocalSystem	-	{BAA6BFA5-88F3-4108-BD13-401B4C431121}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	Logon	Logon trigger	ComHandler	{3bc5dd7d-ea3b-428c-b9b6-723db6a1057}	-	LocalSystem	N/A	{BAAD3A4A-D43E-4282-8FF8-DB4C1FE0D633}
+Schedule Wake To Work	Author	-	-	-	2026-12-09 04:49:59.000000 UTC	-	-	-	Exe	%systemroot%\system32\usoclient.exe	StartWork	Author	-	{BB44DAEF-847A-4619-AF59-CA473D3AF633}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{BB7DC39F-F548-4588-9197-C2F12213CE65}
+LocalUserSyncDataAvailable	Users	-	True	2026-12-09 05:03:15.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-09 05:03:48.000000 UTC	WindowsNotificationFacility	WNF state 7508bca324009615	ComHandler	{8e7c2afb-72b9-415c-9ac2-5037693309b7}	LocalUserSyncDataAvailable	Users	N/A	{BD759069-B159-429B-B1BD-D01299A34D27}
+-	LocalService	-	True	2026-12-10 04:57:42.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 04:58:21.000000 UTC	WindowsNotificationFacility	WNF state 7510bca32f018915	ComHandler	{a31ad6c2-ff4c-43d4-8e90-7101023096f9}	TimeSyncTask	LocalService	N/A	{BE34C44D-1192-446D-AE35-7C9214A07A0A}
+-	LocalService	-	True	2026-12-10 04:57:42.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 04:58:21.000000 UTC	WindowsNotificationFacility	WNF state 7524bca33e06830d	ComHandler	{a31ad6c2-ff4c-43d4-8e90-7101023096f9}	TimeSyncTask	LocalService	N/A	{BE34C44D-1192-446D-AE35-7C9214A07A0A}
+-	LocalSystem	-	-	-	2026-12-08 20:46:42.000000 UTC	-	-	-	Exe	%windir%\system32\rundll32.exe	Windows.Storage.ApplicationData.dll,CleanupTemporaryState	LocalSystem	-	{BEBB7728-850C-4618-BB88-D50757EB0EB4}
+ReconcileConfigs	LocalSystem	-	True	2026-12-09 04:50:36.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-09 04:50:36.000000 UTC	WindowsNotificationFacility	WNF state 7598bca33a019502	ComHandler	{15f5ece1-4550-4a92-8e26-984fd1da54fa}	-	LocalSystem	N/A	{C1C580EE-230A-47C0-8F6F-2DF48E10B23E}
+-	Users	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:30.000000 UTC	WindowsNotificationFacility	WNF state 7508bca33d009602	ComHandler	{48794782-6a1f-47b9-bd52-1d5f95d49c1b}	-	Users	N/A	{C37138D9-47FB-429C-B098-33C5BE461E3E}
+-	Users	-	True	2026-12-10 04:58:29.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:30.000000 UTC	Logon	Logon trigger	ComHandler	{48794782-6a1f-47b9-bd52-1d5f95d49c1b}	-	Users	N/A	{C37138D9-47FB-429C-B098-33C5BE461E3E}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7530bca3381d8441	ComHandler	{e05be1c8-92a8-4757-b575-acaecb4e6a40}	-	Users	N/A	{C4976E90-6B5C-45B9-ACA5-7F5CC2044584}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7510bca3381d8441	ComHandler	{e05be1c8-92a8-4757-b575-acaecb4e6a40}	-	Users	N/A	{C4976E90-6B5C-45B9-ACA5-7F5CC2044584}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7518bca3381d8441	ComHandler	{e05be1c8-92a8-4757-b575-acaecb4e6a40}	-	Users	N/A	{C4976E90-6B5C-45B9-ACA5-7F5CC2044584}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7528bca3381d8441	ComHandler	{e05be1c8-92a8-4757-b575-acaecb4e6a40}	-	Users	N/A	{C4976E90-6B5C-45B9-ACA5-7F5CC2044584}
+-	Author	-	True	2026-12-10 05:17:40.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 05:17:40.000000 UTC	Logon	Logon trigger	ComHandler	{de434264-8fe9-4c0b-a83b-89ebeebff78e}	/RuntimeWide	Author	N/A	{C4BB3D7E-BF6E-42EE-B532-1E0832DA3EA9}
+-	LocalSystem	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:44.000000 UTC	-	-	ComHandler	{b7bffb5a-efa8-4d8c-bbde-c8d5faaf54a1}	WimHashValidation	LocalSystem	N/A	{C7D0D64B-6146-4C21-B4DF-8B3223E3DB2E}
+MicrosoftEdgeUpdateTaskMachineUA{0D939BAA-53BD-4B25-BAF3-544B525ED6F4}	Author	-	True	2026-12-11 07:54:48.000000 UTC	2026-12-09 20:47:24.000000 UTC	2026-12-11 07:54:48.000000 UTC	Time	-	Exe	C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe	/ua /installsource scheduler	Author	-	{C8B92D9E-435B-43EE-9FAE-070E61DD4BCB}
+-	LocalService	-	True	-	2026-12-09 20:46:42.000000 UTC	-	Event	Event trigger: Subscription: <QueryList>
+
+
+
+
+
+
+
+              <Query
+
+
+
+
+
+
+
+                  Id="0"
+
+
+
+
+
+
+
+                  Path="Application"
+
+
+
+
+
+
+
+                  >
+
+
+
+
+
+
+
+                <Select Path="Application">*[System[Provider[@Name='RasClient'] and (Level=4 or Level=0) and (EventID=20281)]]</Select>
+
+
+
+
+
+
+
+              </Query>
+
+
+
+
+
+
+
+            </QueryList>, Queries: []	ComHandler	{c463a0fc-794f-4fdf-9201-1938ceacafa}	-	LocalService	N/A	{C90F18E7-745C-44E7-9D02-463B6BE97450}
+ReconcileFeatures	LocalSystem	-	True	2026-12-10 21:00:44.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:47.000000 UTC	WindowsNotificationFacility	WNF state 7508bca33a019502	ComHandler	{59eecbfe-c2f5-4419-9b99-13fe05ff2675}	-	LocalSystem	N/A	{CA9FDA4D-05EE-4C8C-A8D0-C67CF6E55B6C}
+ReconcileFeatures	LocalSystem	-	True	2026-12-10 21:00:44.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:47.000000 UTC	WindowsNotificationFacility	WNF state 75f8bda33e06830d	ComHandler	{59eecbfe-c2f5-4419-9b99-13fe05ff2675}	-	LocalSystem	N/A	{CA9FDA4D-05EE-4C8C-A8D0-C67CF6E55B6C}
+ReconcileFeatures	LocalSystem	-	True	2026-12-10 21:00:44.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:47.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32a1e890d	ComHandler	{59eecbfe-c2f5-4419-9b99-13fe05ff2675}	-	LocalSystem	N/A	{CA9FDA4D-05EE-4C8C-A8D0-C67CF6E55B6C}
+ReconcileFeatures	LocalSystem	-	True	2026-12-10 21:00:44.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:47.000000 UTC	WindowsNotificationFacility	WNF state 7508bca32b0d890f	ComHandler	{59eecbfe-c2f5-4419-9b99-13fe05ff2675}	-	LocalSystem	N/A	{CA9FDA4D-05EE-4C8C-A8D0-C67CF6E55B6C}
+ReconcileFeatures	LocalSystem	-	True	2026-12-10 21:00:44.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:47.000000 UTC	WindowsNotificationFacility	WNF state 750cbca3290b9641	ComHandler	{59eecbfe-c2f5-4419-9b99-13fe05ff2675}	-	LocalSystem	N/A	{CA9FDA4D-05EE-4C8C-A8D0-C67CF6E55B6C}
+-	LocalService	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:36.000000 UTC	-	-	ComHandler	{3fba60a6-7bf5-4868-a2ca-6623b3dffea6}	-	LocalService	N/A	{CB3FE234-86FD-480D-B99F-8D64B8CD2FCA}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7508bca3250f9541	ComHandler	{5014b7c8-934e-4262-9816-887fa745a6c4}	HASCertRetr	LocalSystem	N/A	{CC1870B3-6731-4E3D-9998-9C8C0308321B}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7510bca324009615	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	MouseSyncDataAvailable	Users	N/A	{CD62B9A7-CEED-4A30-9F16-30D1AE3CA414}
+PolicyConverter	-	-	-	-	-	-	-	-	-	-	-	-	-	{CD644B8B-7297-4AA8-96A4-F4EC1FD24615}
+-	Users	-	-	2026-12-11 05:29:25.000000 UTC	2026-12-08 20:46:42.000000 UTC	2026-12-11 05:29:25.000000 UTC	-	-	Exe	%windir%\system32\rundll32.exe	Startupscan.dll,SusRunTask	Users	-	{DB351805-180A-4A8A-A7FB-048D230942B2}
+SpaceManagerTask	LocalSystem	-	False	-	2026-12-09 20:46:40.000000 UTC	-	Boot	Boot trigger	Exe	%windir%\system32\spaceman.exe	/Work	LocalSystem	-	{DB50AD04-05BC-474F-93EB-C341D19BC4DB}
+SpaceManagerTask	LocalSystem	-	True	-	2026-12-09 20:46:40.000000 UTC	-	WindowsNotificationFacility	WNF state 7510bca33e1e8702	Exe	%windir%\system32\spaceman.exe	/Work	LocalSystem	-	{DB50AD04-05BC-474F-93EB-C341D19BC4DB}
+DirectXDatabaseUpdater	LocalSystem	-	False	2026-12-09 05:06:38.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 05:06:38.000000 UTC	Logon	Logon trigger	-	-	-	LocalSystem	-	{DB668C31-1324-4A15-85EA-0405D4E765DD}
+DirectXDatabaseUpdater	LocalSystem	-	True	2026-12-09 05:06:38.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 05:06:38.000000 UTC	WindowsNotificationFacility	WNF state 7520bca33a019502	-	-	-	LocalSystem	-	{DB668C31-1324-4A15-85EA-0405D4E765DD}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7520bca33e1e8a15	Exe	%systemroot%\system32\usoclient.exe	StartOobeAppsScanAfterUpdate	LocalSystem	-	{DD6E2608-767B-4449-BB55-45CAD83FADA4}
+Monitoring	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:40.000000 UTC	Boot	Boot trigger	Exe	%systemroot%\system32\cmd.exe	/d /c %systemroot%\system32\hpatchmonTask.cmd	LocalSystem	-	{DE9FC27B-FD70-4A87-815D-4B22B6A044BF}
+Monitoring	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:40.000000 UTC	Logon	Logon trigger	Exe	%systemroot%\system32\cmd.exe	/d /c %systemroot%\system32\hpatchmonTask.cmd	LocalSystem	-	{DE9FC27B-FD70-4A87-815D-4B22B6A044BF}
+Monitoring	LocalSystem	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:40.000000 UTC	Time	-	Exe	%systemroot%\system32\cmd.exe	/d /c %systemroot%\system32\hpatchmonTask.cmd	LocalSystem	-	{DE9FC27B-FD70-4A87-815D-4B22B6A044BF}
+-	LocalSystem	-	-	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:00:40.000000 UTC	-	-	ComHandler	{cf4270f5-2e43-4468-83b3-a8c45bb33ea1}	-	LocalSystem	N/A	{DFDFAAE9-EA5E-4F25-ADD2-A3FE05CBE085}
+Device	LocalSystem	-	True	2026-12-10 09:30:47.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 09:30:51.000000 UTC	Time	-	Exe	%windir%\system32\devicecensus.exe	SystemCxt	LocalSystem	-	{E0897054-7E67-42E8-A5C0-290FE1BDB0BA}
+Device	LocalSystem	-	False	2026-12-10 09:30:47.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 09:30:51.000000 UTC	WindowsNotificationFacility	WNF state 750cbca3290b9641	Exe	%windir%\system32\devicecensus.exe	SystemCxt	LocalSystem	-	{E0897054-7E67-42E8-A5C0-290FE1BDB0BA}
+-	InteractiveUsers	-	True	2026-12-10 21:00:31.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 21:00:31.000000 UTC	Logon	Logon trigger	ComHandler	{63260bce-a3fb-4a34-aa51-d4d8e877b62b}	-	InteractiveUsers	N/A	{E0F1B5A5-E83B-4C81-83A2-253F35DF31E5}
+-	WinSQMAccount	-	True	2026-12-11 05:00:01.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-11 05:00:01.000000 UTC	Time	-	-	-	-	WinSQMAccount	-	{E4FED5BC-D567-4044-9642-2EDADF7DE108}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{E514D19D-6BC0-4298-A90D-AA41B59396A1}
+RecommendedTroubleshootingScanner	LocalSystem	-	True	2026-12-09 04:50:54.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 04:50:54.000000 UTC	WindowsNotificationFacility	WNF state 7518bca33a019502	ComHandler	{ad08dcc2-4e35-4486-9d49-547cbd30942d}	-	LocalSystem	N/A	{E9FDE5C7-06DA-4076-AEC7-02A5487C4DA3}
+RecommendedTroubleshootingScanner	LocalSystem	-	True	2026-12-09 04:50:54.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 04:50:54.000000 UTC	WindowsNotificationFacility	WNF state 7508bca33f1a9502	ComHandler	{ad08dcc2-4e35-4486-9d49-547cbd30942d}	-	LocalSystem	N/A	{E9FDE5C7-06DA-4076-AEC7-02A5487C4DA3}
+RecommendedTroubleshootingScanner	LocalSystem	-	True	2026-12-09 04:50:54.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 04:50:54.000000 UTC	WindowsNotificationFacility	WNF state 7510bca33f1a9502	ComHandler	{ad08dcc2-4e35-4486-9d49-547cbd30942d}	-	LocalSystem	N/A	{E9FDE5C7-06DA-4076-AEC7-02A5487C4DA3}
+RecommendedTroubleshootingScanner	LocalSystem	-	False	2026-12-09 04:50:54.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-09 04:50:54.000000 UTC	Boot	Boot trigger	ComHandler	{ad08dcc2-4e35-4486-9d49-547cbd30942d}	-	LocalSystem	N/A	{E9FDE5C7-06DA-4076-AEC7-02A5487C4DA3}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7534bca3201d8741	ComHandler	{62b2dd2c-f129-42ee-bf59-55d3fd21c215}	DetectHardwareChange	LocalSystem	N/A	{EA454F25-D763-42A3-B501-5F741CAA5BB8}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7540bca3201d8741	ComHandler	{62b2dd2c-f129-42ee-bf59-55d3fd21c215}	DetectHardwareChange	LocalSystem	N/A	{EA454F25-D763-42A3-B501-5F741CAA5BB8}
+SvcRestartTask	NetworkService	-	True	-	2026-12-09 20:46:42.000000 UTC	-	Time	-	ComHandler	{b1aebb5d-ead9-4476-b375-9c3ed9f32afc}	timer	NetworkService	N/A	{EBBD491B-D054-4669-AB31-07F0B5970A6F}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7538bca324009615	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	RemoteMouseSyncDataAvailable	Users	N/A	{EDB5B7CC-152F-4D44-98C2-F5CEDCB27A59}
+-	LocalSystem	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7560bca322028f02	Exe	%systemroot%\system32\usoclient.exe	StartOobeAppsScan	LocalSystem	-	{EDC62534-48CF-4D30-A263-32780ED68B57}
+-	Users	-	True	-	2026-12-09 20:46:42.000000 UTC	-	WindowsNotificationFacility	WNF state 7540bca324009615	ComHandler	{378eab97-efd6-4ed5-9ad9-e64a6aa1e6fa}	RemotePenSyncDataAvailable	Users	N/A	{F11B1DD6-44AB-4842-8C9C-6FB8272DCE3A}
+-	LocalSystemAccount	-	-	2026-12-10 21:01:05.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 21:02:14.000000 UTC	-	-	ComHandler	{927ea2af-1c54-43d5-825e-74ce028eee}	-	LocalSystemAccount	N/A	{F3475DC3-625B-48EA-B471-DDB64F03977D}
+RegisterDeviceAccountChange	System	-	True	2026-12-10 05:13:30.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 05:13:30.000000 UTC	WindowsNotificationFacility	WNF state 7540bca33e0b8441	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -AccountChange	System	N/A	{F374D396-6F94-4A15-AF12-7E1990515D48}
+RegisterDeviceAccountChange	System	-	True	2026-12-10 05:13:30.000000 UTC	2026-12-09 20:46:42.000000 UTC	2026-12-10 05:13:30.000000 UTC	WindowsNotificationFacility	WNF state 7560bda33e06830d	ComHandler	{ae31b729-d5fd-401e-af42-784074835afe}	-RegisterDevice -AccountChange	System	N/A	{F374D396-6F94-4A15-AF12-7E1990515D48}
+Scheduled	Users	-	-	-	2026-12-05 20:46:42.000000 UTC	-	-	-	ComHandler	{c1f85ef8-bcc2-4606-bb39-70c523715eb3}	-	Users	N/A	{F38F5944-B27C-41ED-8DC0-2A828A68B1A0}
+-	-	-	-	-	-	-	-	-	-	-	-	-	-	{F3E6E7ED-A196-4E44-8803-55FAB3AD4E29}
+-	LocalSystem	-	True	2026-12-10 04:58:32.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:57.000000 UTC	Boot	Boot trigger	-	-	-	LocalSystem	-	{F49854D8-60F3-475E-8F40-E85C4EC04138}
+-	LocalSystem	-	True	2026-12-10 04:58:32.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:57.000000 UTC	WindowsNotificationFacility	WNF state 7580bca32916c641	-	-	-	LocalSystem	-	{F49854D8-60F3-475E-8F40-E85C4EC04138}
+-	LocalSystem	-	True	2026-12-10 04:58:32.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-10 04:58:57.000000 UTC	WindowsNotificationFacility	WNF state 7588bca32916c641	-	-	-	LocalSystem	-	{F49854D8-60F3-475E-8F40-E85C4EC04138}
+VerifiedPublisherCertStoreCheck	LocalService	-	True	2026-12-11 08:01:34.000000 UTC	2026-12-09 20:46:40.000000 UTC	2026-12-11 08:01:35.000000 UTC	Boot	Boot trigger	-	-	-	LocalService	-	{F65E78D2-6CBA-464C-921F-C03CAD0A1A91}
+RefreshCache	-	-	-	-	-	-	-	-	-	-	-	-	-	{F67D4303-852B-4C92-99D0-6440B5648D37}
+-	Author	-	True	2026-12-11 01:43:34.000000 UTC	2026-12-09 05:07:52.000000 UTC	2026-12-11 01:43:36.000000 UTC	WindowsNotificationFacility	WNF state 7550b9a33e06830d	ComHandler	{f576b2f9-7850-4226-adb0-e5993fed4f02}	-	Author	N/A	{F70B9C35-8214-4586-B71F-851B71D75CFD}
+-	Author	-	True	2026-12-11 01:43:34.000000 UTC	2026-12-09 05:07:52.000000 UTC	2026-12-11 01:43:36.000000 UTC	Time	-	ComHandler	{f576b2f9-7850-4226-adb0-e5993fed4f02}	-	Author	N/A	{F70B9C35-8214-4586-B71F-851B71D75CFD}
+-	Author	-	True	2026-12-11 01:43:34.000000 UTC	2026-12-09 05:07:52.000000 UTC	2026-12-11 01:43:36.000000 UTC	Time	-	ComHandler	{f576b2f9-7850-4226-adb0-e5993fed4f02}	-	Author	N/A	{F70B9C35-8214-4586-B71F-851B71D75CFD}
+Initialization	LocalSystem	-	True	-	2026-12-09 20:46:43.000000 UTC	-	WindowsNotificationFacility	WNF state 7518bca32b1d940d	ComHandler	{dcff735b-64f7-45f3-b39c-6c66bbe2120f}	-	LocalSystem	N/A	{FD953D65-B217-4C79-946C-40F34EA51665}
+-	Users	-	True	-	2026-12-09 20:46:43.000000 UTC	-	WindowsNotificationFacility	WNF state 3508bca3280a9641	ComHandler	{61bcd1b9-340c-40ec-9d41-d7f1c0632f05}	AppLaunch	Users	N/A	{FEE6FEFC-0124-4367-8B6E-CF4E8671FCD7}
+-	LocalSystem	-	True	-	2026-12-09 20:46:43.000000 UTC	-	Logon	Logon trigger	ComHandler	{60518d03-5471-420c-8cd8-8c3e7684cdf5}	Limit	LocalSystem	N/A	{FF8A021F-F277-42D1-90D9-82219B4F22F4}

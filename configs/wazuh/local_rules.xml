@@ -1,0 +1,149 @@
+<!--
+  Home SOC Lab - custom Wazuh rules (deploy as /var/ossec/etc/rules/local_rules.xml on the manager).
+  Source of truth for each detection is the Sigma rule named in <group>sigma_...</group>.
+
+  Why if_sid "61603, 92032": built-in rule 92032 matches ANY process started by cmd.exe and would
+  otherwise "claim" the event first, so a rule hanging only off 61603 (Sysmon EID 1) never fires.
+  Wazuh stores Windows paths with doubled backslashes, hence \\\\ in the patterns.
+-->
+
+<group name="soclab,windows,sysmon,">
+
+  <rule id="100100" level="5">
+    <if_sid>61603, 92032</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\systeminfo\.exe$</field>
+    <field name="win.eventdata.parentImage" type="pcre2">(?i)\\\\(cmd|powershell|pwsh)\.exe$</field>
+    <description>SOC Lab: systeminfo run from a shell (host reconnaissance)</description>
+    <mitre><id>T1082</id></mitre>
+    <group>sigma_win_recon_systeminfo,</group>
+  </rule>
+
+  <rule id="100101" level="15">
+    <if_sid>61603, 92032</if_sid>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)comsvcs.*(minidump|#24)</field>
+    <description>SOC Lab: LSASS dump attempt via comsvcs.dll MiniDump ($(win.eventdata.image))</description>
+    <mitre><id>T1003.001</id></mitre>
+    <group>sigma_win_lsass_dump_comsvcs,</group>
+  </rule>
+
+  <rule id="100102" level="12">
+    <if_sid>61603, 92032</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\rundll32\.exe$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)(vbscript:|javascript:|RunHTMLApplication)</field>
+    <description>SOC Lab: rundll32 executing script protocol (signed binary proxy execution)</description>
+    <mitre><id>T1218.011</id></mitre>
+    <group>sigma_win_rundll32_script_protocol,</group>
+  </rule>
+
+  <rule id="100103" level="12">
+    <if_sid>61603, 92032</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\mshta\.exe$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)(vbscript:|javascript:)</field>
+    <description>SOC Lab: mshta executing inline script</description>
+    <mitre><id>T1218.005</id></mitre>
+    <group>sigma_win_mshta_inline_script,</group>
+  </rule>
+
+  <rule id="100104" level="12">
+    <if_sid>61603, 92032</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\certutil\.exe$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)(urlcache|verifyctl).*https?://</field>
+    <description>SOC Lab: certutil used to download a file</description>
+    <mitre><id>T1105</id></mitre>
+    <group>sigma_win_certutil_download,</group>
+  </rule>
+
+</group>
+
+<group name="soclab,zeek,">
+
+  <!-- Level 2, not 0: analysisd discards level-0 matches before storing them for if_matched_sid
+       correlation, so a level-0 parent never lets 100111 count. Level 2 stays below the default
+       alert threshold (log_alert_level 3), so single failed connections do not create alerts. -->
+  <rule id="100110" level="2">
+    <decoded_as>json</decoded_as>
+    <!-- zeek.log is the label set by the sensor's localfile config. (Matching on <location> did not
+         fire in run 2: for agent events analysisd sees a prefixed location string.) -->
+    <field name="zeek.log">^conn$</field>
+    <field name="conn_state">^REJ$|^S0$</field>
+    <description>SOC Lab: Zeek refused/unanswered connection from $(id_orig_h)</description>
+    <group>sigma_net_portscan_zeek,</group>
+  </rule>
+
+  <rule id="100111" level="10" frequency="30" timeframe="60" ignore="120">
+    <if_matched_sid>100110</if_matched_sid>
+    <same_field>id_orig_h</same_field>
+    <description>SOC Lab: port scan, 30+ refused/unanswered connections from $(id_orig_h) within 60s</description>
+    <mitre><id>T1046</id></mitre>
+    <group>sigma_net_portscan_zeek,</group>
+  </rule>
+
+</group>
+
+<!-- ======================= False-positive tuning ======================= -->
+<group name="soclab,tuning,">
+
+  <!-- 92213 (level 15) fires every time PowerShell starts: it drops a harmless
+       __PSScriptPolicyTest_*.ps1 probe in %TEMP%. Suppress only that exact name, from powershell.exe. -->
+  <rule id="100200" level="0">
+    <if_sid>92213</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\WindowsPowerShell\\\\v1\.0\\\\powershell\.exe$</field>
+    <field name="win.eventdata.targetFilename" type="pcre2">(?i)\\\\__PSScriptPolicyTest_[a-z0-9]+\.[a-z0-9]+\.ps1$</field>
+    <description>SOC Lab tuning: PowerShell execution-policy probe file (benign)</description>
+  </rule>
+
+  <!-- 92154 (taskschd.dll loaded): Windows components and Microsoft updaters load it constantly.
+       Allowlist by FULL path so a renamed binary elsewhere still alerts. schtasks.exe stays alerting. -->
+  <rule id="100201" level="0">
+    <if_sid>92154</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)^C:\\\\Windows\\\\System32\\\\(svchost|taskhostw|sppsvc|MRT|DeviceCensus)\.exe$|^C:\\\\Windows\\\\Microsoft\.NET\\\\Framework(64)?\\\\v4\.0\.30319\\\\ngen\.exe$|^C:\\\\Windows\\\\UUS\\\\amd64\\\\MoUsoCoreWorker\.exe$|^C:\\\\Program Files \(x86\)\\\\Microsoft\\\\EdgeUpdate\\\\MicrosoftEdgeUpdate\.exe$|^C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Platform\\\\[^\\\\]+\\\\MsMpEng\.exe$|\\\\SystemApps\\\\[^\\\\]+\\\\SoftLandingTask\\\\SoftLandingTask\.exe$|^C:\\\\Users\\\\[^\\\\]+\\\\AppData\\\\Local\\\\Microsoft\\\\OneDrive\\\\OneDrive\.exe$</field>
+    <description>SOC Lab tuning: taskschd.dll loaded by a known Windows/Microsoft binary</description>
+  </rule>
+
+  <!-- 92910 (level 12, Explorer accessed): OneDrive's shell integration opens explorer.exe. -->
+  <rule id="100202" level="0">
+    <if_sid>92910</if_sid>
+    <field name="win.eventdata.sourceImage" type="pcre2">(?i)^C:\\\\Users\\\\[^\\\\]+\\\\AppData\\\\Local\\\\Microsoft\\\\OneDrive\\\\OneDrive\.exe$</field>
+    <description>SOC Lab tuning: OneDrive accessing Explorer (benign shell integration)</description>
+  </rule>
+
+  <!-- ===== Round 2 (from the 24 h benign baseline, 2026-12-10/11) ===== -->
+
+  <!-- 92058 (level 12): Windows' own shim-database maintenance task, sdbinst -m -bg started by svchost. -->
+  <rule id="100203" level="0">
+    <if_sid>92058</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)^C:\\\\Windows\\\\System32\\\\sdbinst\.exe$</field>
+    <field name="win.eventdata.parentImage" type="pcre2">(?i)^C:\\\\Windows\\\\System32\\\\svchost\.exe$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)sdbinst\.exe\s+-m\s+-bg$</field>
+    <description>SOC Lab tuning: Windows background shim database maintenance (benign)</description>
+  </rule>
+
+  <!-- 92205 (level 9): the same PowerShell policy-test probe, written to C:\Windows\SystemTemp by the
+       32-bit PowerShell the (32-bit) Wazuh agent uses for its configuration checks. -->
+  <rule id="100204" level="0">
+    <if_sid>92205</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\WindowsPowerShell\\\\v1\.0\\\\powershell\.exe$</field>
+    <field name="win.eventdata.targetFilename" type="pcre2">(?i)\\\\__PSScriptPolicyTest_[a-z0-9]+\.[a-z0-9]+\.ps1$</field>
+    <description>SOC Lab tuning: PowerShell execution-policy probe file in SystemTemp (benign)</description>
+  </rule>
+
+  <!-- 92217 (level 6): Windows servicing extracts ssshim.dll into a GUID folder under SystemTemp. -->
+  <rule id="100205" level="0">
+    <if_sid>92217</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)^C:\\\\Windows\\\\System32\\\\taskhostw\.exe$</field>
+    <field name="win.eventdata.targetFilename" type="pcre2">(?i)\\\\SystemTemp\\\\\{[0-9A-F-]{36}\}\\\\ssshim\.dll$</field>
+    <description>SOC Lab tuning: Windows servicing stack shim DLL (benign)</description>
+  </rule>
+
+  <!-- 92031 (level 3): the Wazuh agent's own inventory collection runs "net user" every few hours.
+       Only the net.exe event with the agent as direct parent is suppressed. Its net1.exe child (parent:
+       SysWOW64\net.exe) stays alerting: rules cannot see the grandparent, and allowlisting every 32-bit
+       net.exe -> net1.exe would also hide a 32-bit implant running "net user". Accepted: about 4 low alerts/day. -->
+  <rule id="100206" level="0">
+    <if_sid>92031</if_sid>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\\\SysWOW64\\\\net\.exe$</field>
+    <field name="win.eventdata.parentImage" type="pcre2">(?i)^C:\\\\Program Files \(x86\)\\\\ossec-agent\\\\wazuh-agent\.exe$</field>
+    <description>SOC Lab tuning: Wazuh agent inventory running net user (benign)</description>
+  </rule>
+
+</group>

@@ -1,0 +1,21 @@
+title: 'Security Event Log Cleared'
+id: c5cfc705-e604-4d1f-8a1f-d9dd99f159e3
+status: experimental
+description: 'Security event 1102: the audit log was cleared.'
+references:
+    - https://attack.mitre.org/techniques/T1070/001/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.defense_evasion
+    - attack.t1070.001
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 1102
+    condition: selection
+falsepositives:
+    - Planned log maintenance (should be change-managed)
+level: high

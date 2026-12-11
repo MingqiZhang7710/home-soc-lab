@@ -1,0 +1,25 @@
+title: 'Mshta Executing Inline Script'
+id: 7e8dc846-d656-4aa4-a83c-f918dc5f5b6a
+status: experimental
+description: 'mshta.exe given inline vbscript:/javascript: code instead of an .hta file.'
+references:
+    - https://attack.mitre.org/techniques/T1218/005/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.defense_evasion
+    - attack.t1218.005
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\mshta.exe'
+    selection_cli:
+        CommandLine|contains:
+            - 'vbscript:'
+            - 'javascript:'
+    condition: all of selection_*
+falsepositives:
+    - Very old line-of-business applications
+level: high

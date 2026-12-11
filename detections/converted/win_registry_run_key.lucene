@@ -1,0 +1,1 @@
+(data.win.system.channel:Microsoft\-Windows\-Sysmon\/Operational AND data.win.system.eventID:13) AND ((data.win.eventdata.targetObject:(*\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run\\\\* OR *\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\RunOnce\\\\*)) AND (NOT (data.win.eventdata.image:(*\\\\msiexec.exe OR *\\\\OneDriveSetup.exe))))

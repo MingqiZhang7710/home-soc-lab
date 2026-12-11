@@ -1,0 +1,29 @@
+title: 'Certutil Used to Download a File'
+id: b61aea5e-9700-4039-bd0c-3c56b460e8ce
+status: experimental
+description: 'certutil with -urlcache or -verifyctl fetching a URL, a LOLBin download technique.'
+references:
+    - https://attack.mitre.org/techniques/T1105/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.command_and_control
+    - attack.t1105
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\certutil.exe'
+    selection_flag:
+        CommandLine|contains:
+            - 'urlcache'
+            - 'verifyctl'
+    selection_url:
+        CommandLine|contains:
+            - 'http://'
+            - 'https://'
+    condition: all of selection_*
+falsepositives:
+    - Rare certificate troubleshooting by administrators
+level: high

@@ -1,0 +1,31 @@
+title: 'Local Account and Group Enumeration'
+id: 224003f3-6306-456c-9468-a4675d2d80c6
+status: experimental
+description: 'net/net1 user or localgroup enumeration, or cmdkey listing stored credentials.'
+references:
+    - https://attack.mitre.org/techniques/T1087/001/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.discovery
+    - attack.t1087.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_net:
+        Image|endswith:
+            - '\net.exe'
+            - '\net1.exe'
+        CommandLine|contains:
+            - ' user'
+            - ' localgroup'
+    filter_add:
+        CommandLine|contains: '/add'
+    selection_cmdkey:
+        Image|endswith: '\cmdkey.exe'
+        CommandLine|contains: '/list'
+    condition: (selection_net and not filter_add) or selection_cmdkey
+falsepositives:
+    - Helpdesk troubleshooting
+level: low

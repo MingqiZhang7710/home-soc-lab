@@ -1,0 +1,25 @@
+title: 'Systeminfo Executed From a Shell'
+id: 7dd18312-4ca2-47ae-a543-f911b77b944d
+status: experimental
+description: 'systeminfo.exe launched by cmd or PowerShell, typical of post-exploitation host reconnaissance.'
+references:
+    - https://attack.mitre.org/techniques/T1082/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.discovery
+    - attack.t1082
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith: '\systeminfo.exe'
+        ParentImage|endswith:
+            - '\cmd.exe'
+            - '\powershell.exe'
+            - '\pwsh.exe'
+    condition: selection
+falsepositives:
+    - Administrators and inventory scripts
+level: low

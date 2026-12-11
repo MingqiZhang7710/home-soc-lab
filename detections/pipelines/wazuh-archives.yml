@@ -1,0 +1,81 @@
+# pySigma processing pipeline: Sigma generic fields -> Wazuh 4.x archive/alert document fields.
+# Usage: sigma convert -t opensearch_lucene -p detections/pipelines/wazuh-archives.yml detections/sigma/
+name: Wazuh archives (Home SOC Lab)
+priority: 30
+transformations:
+  # ---- restrict each logsource to the matching Wazuh events ----
+  - id: logsource_process_creation
+    type: add_condition
+    conditions:
+      data.win.system.channel: 'Microsoft-Windows-Sysmon/Operational'
+      data.win.system.eventID: '1'
+    rule_conditions:
+      - type: logsource
+        category: process_creation
+        product: windows
+  - id: logsource_registry_set
+    type: add_condition
+    conditions:
+      data.win.system.channel: 'Microsoft-Windows-Sysmon/Operational'
+      data.win.system.eventID: '13'
+    rule_conditions:
+      - type: logsource
+        category: registry_set
+        product: windows
+  - id: logsource_ps_script
+    type: add_condition
+    conditions:
+      data.win.system.eventID: '4104'
+    rule_conditions:
+      - type: logsource
+        category: ps_script
+        product: windows
+  - id: logsource_security
+    type: add_condition
+    conditions:
+      data.win.system.channel: 'Security'
+    rule_conditions:
+      - type: logsource
+        service: security
+        product: windows
+  - id: logsource_zeek_conn
+    type: add_condition
+    conditions:
+      location: '/opt/zeek/logs/current/conn.log'
+    rule_conditions:
+      - type: logsource
+        product: zeek
+        service: conn
+  - id: logsource_sshd
+    type: add_condition
+    conditions:
+      predecoder.program_name: 'sshd'
+    rule_conditions:
+      - type: logsource
+        product: linux
+        service: sshd
+  # ---- field names ----
+  - id: field_mapping
+    type: field_name_mapping
+    mapping:
+      Image: data.win.eventdata.image
+      ParentImage: data.win.eventdata.parentImage
+      CommandLine: data.win.eventdata.commandLine
+      TargetObject: data.win.eventdata.targetObject
+      ScriptBlockText: data.win.eventdata.scriptBlockText
+      EventID: data.win.system.eventID
+      conn_state: data.conn_state
+      id.orig_h: data.id_orig_h
+      Hostname: predecoder.hostname
+  # ---- Wazuh stores every Windows backslash doubled ("C:\\Windows") ----
+  - id: double_backslashes
+    type: replace_string
+    regex: '\\'
+    replacement: '\\\\'
+    field_name_conditions:
+      - type: include_fields
+        fields:
+          - data.win.eventdata.image
+          - data.win.eventdata.parentImage
+          - data.win.eventdata.commandLine
+          - data.win.eventdata.targetObject

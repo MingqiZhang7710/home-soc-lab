@@ -1,0 +1,122 @@
+{
+  "name": "Home SOC Lab - detection coverage",
+  "versions": {
+    "attack": "16",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Techniques emulated with Atomic Red Team / Kali and detected in Wazuh (run 2: 15/15 tests). Green = built-in Wazuh rule, blue = custom rule written from Sigma.",
+  "techniques": [
+    {
+      "techniqueID": "T1082",
+      "score": 100,
+      "color": "#5b9bd5",
+      "enabled": true,
+      "comment": "Detected by custom rule(s): 100100"
+    },
+    {
+      "techniqueID": "T1087.001",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 92031"
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 100,
+      "color": "#5b9bd5",
+      "enabled": true,
+      "comment": "Detected by custom rule(s): 100111 (Zeek)"
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 92057, 91809, 92041"
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 60228"
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 92302"
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 61138, 92307"
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 92040, 60109"
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 100,
+      "color": "#5b9bd5",
+      "enabled": true,
+      "comment": "Detected by custom rule(s): 100101"
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 5763, 5712"
+    },
+    {
+      "techniqueID": "T1218.011",
+      "score": 100,
+      "color": "#5b9bd5",
+      "enabled": true,
+      "comment": "Detected by custom rule(s): 100102"
+    },
+    {
+      "techniqueID": "T1218.005",
+      "score": 100,
+      "color": "#5b9bd5",
+      "enabled": true,
+      "comment": "Detected by custom rule(s): 100103"
+    },
+    {
+      "techniqueID": "T1070.001",
+      "score": 100,
+      "color": "#7cc47f",
+      "enabled": true,
+      "comment": "Detected by built-in rule(s): 63103"
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 100,
+      "color": "#5b9bd5",
+      "enabled": true,
+      "comment": "Detected by custom rule(s): 100104"
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "Detected by built-in Wazuh rule",
+      "color": "#7cc47f"
+    },
+    {
+      "label": "Detected by custom rule (Sigma -> Wazuh)",
+      "color": "#5b9bd5"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "hideDisabled": false
+}

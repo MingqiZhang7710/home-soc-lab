@@ -1,0 +1,108 @@
+Volatility 3 Framework 2.28.2
+
+Last Write Time	Hive Offset	Type	Key	Name	Data	Volatile
+
+-	0xe486ca2c0000	Key	[NONAME]\ControlSet001\Control\Lsa	-	-	-
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	AccessProviders	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Audit	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	CentralizedAccessPolicies	N/A	False
+2024-04-01 07:27:24.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	ComponentUpdates	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Credssp	N/A	False
+2026-12-09 20:48:10.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Data	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	DPL	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	FipsAlgorithmPolicy	N/A	False
+2026-12-09 20:48:10.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	GBG	N/A	False
+2026-12-09 20:48:10.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	JD	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Kerberos	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	MSV1_0	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	OfflineLSA	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	OfflineSAM	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	OSConfig	N/A	False
+2026-12-09 20:48:10.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Skew1	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	SSO	N/A	False
+2026-12-09 20:45:35.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	SspiCache	N/A	False
+2024-04-01 07:26:33.000000 UTC	0xe486ca2c5000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Tracing	N/A	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	auditbasedirectories	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	auditbaseobjects	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_MULTI_SZ	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Authentication Packages	msv1_0
+
+	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Bounds	
+00 30 00 00 00 20 00 00                         .0... ..        	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	crashonauditfail	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	fullprivilegeauditing	
+00                                              .               	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	LimitBlankPasswordUse	1	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	NoLmHash	1	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_MULTI_SZ	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Notification Packages	scecli
+
+	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_MULTI_SZ	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	Security Packages	""
+
+	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	IsPplAutoEnabled	1	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	RunAsPPL	2	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	RunAsPPLBoot	2	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	LsaPid	844	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	LsaCfgFlagsDefault	2	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	SecureBoot	1	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	ProductType	4	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	disabledomaincreds	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	everyoneincludesanonymous	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	forceguest	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	restrictanonymous	0	False
+2026-12-10 04:57:22.000000 UTC	0xe486ca2c5000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa	restrictanonymoussam	1	False
+-	0xe486ca381000	Key	\REGISTRY\MACHINE\HARDWARE\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cabe5000	Key	\SystemRoot\System32\Config\SOFTWARE\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ce00f000	Key	\Device\HarddiskVolume1\EFI\Microsoft\Boot\BCD\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cabd0000	Key	\SystemRoot\System32\Config\DEFAULT\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cabe3000	Key	\SystemRoot\System32\Config\SECURITY\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cacdb000	Key	\SystemRoot\System32\Config\SAM\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ce8d1000	Key	\??\C:\WINDOWS\ServiceProfiles\NetworkService\NTUSER.DAT\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ceb42000	Key	\??\C:\WINDOWS\ServiceProfiles\LocalService\NTUSER.DAT\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ceb40000	Key	\SystemRoot\System32\Config\BBI\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d3b09000	Key	\??\C:\WINDOWS\ServiceProfiles\NetworkService\AppData\Local\Microsoft\Windows\DeliveryOptimization\State\dosvcState.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ca710000	Key	\??\C:\Users\mz298\ntuser.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cee84000	Key	\??\C:\Users\mz298\AppData\Local\Microsoft\Windows\UsrClass.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ce7ab000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.61869836.InpApp_1000.26100.9278.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cecba000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.61869722.Speion_1000.26100.9278.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cef4f000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.61869721.Livtop_1000.26100.9278.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d4bbd000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.61869720.Voiess_1000.26100.9278.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d100a000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.CoreAI_1000.26100.9457.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d39b9000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.Photon_1000.26100.10.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d05cb000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.OOBE_1000.26100.55.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ced93000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.FileExp_1000.26100.10.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d6af1000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.Core_1000.26100.133.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486ce99b000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.CBS_1000.26100.360.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d2520000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.UI.Xaml.CBS_9.2603.18001.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d2532000	Key	\??\C:\ProgramData\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\e43e2e75a119a14a.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d7365000	Key	\??\C:\ProgramData\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\e43e2e75a119a14a_COM15.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d3206000	Key	\??\C:\ProgramData\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\e43e2e75a119a14a.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d4e07000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.StartMenuExperienceHost_10.0.26100.4768_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d3a70000	Key	\??\C:\Users\mz298\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d0ae8000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.WebExperience_526.28801.60.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d16a9000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WindowsAppRuntime.CBS.1.6_6000.900.156.100_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d0bae000	Key	\??\C:\ProgramData\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\584d95d76e842100.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d047c000	Key	\??\C:\Users\mz298\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\SystemAppData\Helium\User.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d00c1000	Key	\??\C:\Users\mz298\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\SystemAppData\Helium\UserClasses.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486cec68000	Key	\??\C:\ProgramData\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\584d95d76e842100_COM15.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d0295000	Key	\??\C:\ProgramData\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\584d95d76e842100.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d0337000	Key	\??\C:\Users\mz298\AppData\Local\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d2195000	Key	\??\C:\ProgramData\Packages\Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbwe\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\d72aacfd53545cf8.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d5fa8000	Key	\??\C:\Users\mz298\AppData\Local\Packages\Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbwe\SystemAppData\Helium\User.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d666f000	Key	\??\C:\Users\mz298\AppData\Local\Packages\Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbwe\SystemAppData\Helium\UserClasses.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d6a40000	Key	\??\C:\ProgramData\Packages\Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbwe\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\d72aacfd53545cf8_COM15.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d672a000	Key	\??\C:\ProgramData\Packages\Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbwe\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\d72aacfd53545cf8.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d0b74000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WidgetsPlatformRuntime_1.6.23.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d1697000	Key	\??\C:\Users\mz298\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d1e1e000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WindowsAppRuntime.2_2.7.2.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486e0072000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.LockApp_10.0.26100.9278_neutral__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486e05dd000	Key	\??\C:\Users\mz298\AppData\Local\Packages\Microsoft.LockApp_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486e10b8000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.ShellExperienceHost_10.0.26100.8115_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486dd891000	Key	\??\C:\ProgramData\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\466c5c5fac73217.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d2b83000	Key	\??\C:\Users\mz298\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\SystemAppData\Helium\User.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486e0025000	Key	\??\C:\Users\mz298\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\SystemAppData\Helium\UserClasses.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d66a3000	Key	\??\C:\ProgramData\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\466c5c5fac73217_COM15.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d4e60000	Key	\??\C:\ProgramData\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\S-1-12-1-3049618166-1246205823-3292919724-2872787643\SystemAppData\Helium\Cache\466c5c5fac73217.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486d387e000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-
+-	0xe486e1e0f000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.UI.Xaml.2.8_8.2511.26001.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Control\Lsa	-	-	-

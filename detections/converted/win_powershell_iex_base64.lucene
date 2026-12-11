@@ -1,0 +1,1 @@
+data.win.system.eventID:4104 AND (data.win.eventdata.scriptBlockText:*FromBase64String* AND (data.win.eventdata.scriptBlockText:(*iex\ * OR *iex\(* OR *Invoke\-Expression*)))

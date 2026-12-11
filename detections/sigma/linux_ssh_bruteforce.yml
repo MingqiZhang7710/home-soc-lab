@@ -1,0 +1,40 @@
+title: 'SSH Failed Authentication'
+id: 452b8311-6aab-47ac-bd64-f9d86aa67ab5
+name: sshd_failed_auth
+status: experimental
+description: 'Base rule. sshd reports a failed password or an invalid user.'
+author: Home SOC Lab
+date: 2026-12-10
+logsource:
+    product: linux
+    service: sshd
+detection:
+    keywords:
+        - 'Failed password'
+        - 'Invalid user'
+    condition: keywords
+level: informational
+---
+title: 'SSH Password Guessing'
+id: c9a9454d-ed79-4406-a994-6d634561f9f2
+status: experimental
+description: '10 or more failed SSH logins against one host within one minute.'
+references:
+    - https://attack.mitre.org/techniques/T1110/001/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.credential_access
+    - attack.t1110.001
+correlation:
+    type: event_count
+    rules:
+        - sshd_failed_auth
+    group-by:
+        - Hostname
+    timespan: 1m
+    condition:
+        gte: 10
+falsepositives:
+    - A user repeatedly mistyping a password (lower threshold produces these)
+level: medium

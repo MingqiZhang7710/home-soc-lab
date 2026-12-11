@@ -1,0 +1,21 @@
+title: 'Local User Account Created'
+id: ed5d780a-28a2-4129-a845-71309bde8b6d
+status: experimental
+description: 'Security event 4720: a new local user account was created.'
+references:
+    - https://attack.mitre.org/techniques/T1136/001/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.persistence
+    - attack.t1136.001
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4720
+    condition: selection
+falsepositives:
+    - Account provisioning by administrators
+level: medium

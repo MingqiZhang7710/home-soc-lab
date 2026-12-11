@@ -1,0 +1,21 @@
+# Never commit secrets, memory images or large raw evidence
+*.env
+.env
+secrets/
+*.vmem
+*.raw
+*.dmp
+*.mem
+*.pcap
+*.pcapng
+evidence/raw/
+__pycache__/
+*.pyc
+tools/
+
+# Volatility debug output and stderr (large / noisy)
+evidence/memory/00-diag.log
+evidence/memory/*.err
+evidence/memory/09-filescan.txt
+__pycache__/
+*.pyc

@@ -1,0 +1,41 @@
+title: 'Zeek Rejected or Unanswered Connection'
+id: b7b66037-3449-41b6-b8f7-f65ffc878750
+name: zeek_failed_connection
+status: experimental
+description: 'Base rule. A TCP connection attempt that was refused (REJ) or never answered (S0).'
+author: Home SOC Lab
+date: 2026-12-10
+logsource:
+    product: zeek
+    service: conn
+detection:
+    selection:
+        conn_state:
+            - 'REJ'
+            - 'S0'
+    condition: selection
+level: informational
+---
+title: 'Port Scan From a Single Source'
+id: 2b414510-31d8-40aa-8f70-0af9aaee160d
+status: experimental
+description: '30 or more refused or unanswered connections from one host within one minute (network service discovery).'
+references:
+    - https://attack.mitre.org/techniques/T1046/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.discovery
+    - attack.t1046
+correlation:
+    type: event_count
+    rules:
+        - zeek_failed_connection
+    group-by:
+        - id.orig_h
+    timespan: 1m
+    condition:
+        gte: 30
+falsepositives:
+    - Vulnerability scanners and network monitoring tools (allowlist their IPs)
+level: medium

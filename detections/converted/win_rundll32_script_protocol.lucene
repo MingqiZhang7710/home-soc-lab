@@ -1,0 +1,1 @@
+(data.win.system.channel:Microsoft\-Windows\-Sysmon\/Operational AND data.win.system.eventID:1) AND (data.win.eventdata.image:*\\\\rundll32.exe AND (data.win.eventdata.commandLine:(*vbscript\:* OR *javascript\:* OR *RunHTMLApplication*)))

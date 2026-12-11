@@ -1,0 +1,27 @@
+title: 'Registry Run Key Modified'
+id: fe0c2086-2498-44d5-a8ce-64bb7f43a550
+status: experimental
+description: 'A value was written under a Run or RunOnce key so a program starts at logon.'
+references:
+    - https://attack.mitre.org/techniques/T1547/001/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.persistence
+    - attack.t1547.001
+logsource:
+    category: registry_set
+    product: windows
+detection:
+    selection:
+        TargetObject|contains:
+            - '\Software\Microsoft\Windows\CurrentVersion\Run\'
+            - '\Software\Microsoft\Windows\CurrentVersion\RunOnce\'
+    filter_installers:
+        Image|endswith:
+            - '\msiexec.exe'
+            - '\OneDriveSetup.exe'
+    condition: selection and not filter_installers
+falsepositives:
+    - New software that registers itself to start at logon
+level: medium

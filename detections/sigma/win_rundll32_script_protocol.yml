@@ -1,0 +1,26 @@
+title: 'Rundll32 Executing Script Protocol'
+id: 8f36b40d-4d70-495e-996c-19446916632b
+status: experimental
+description: 'rundll32 with a vbscript:/javascript: protocol or RunHTMLApplication, used to run script code through a signed binary.'
+references:
+    - https://attack.mitre.org/techniques/T1218/011/
+author: Home SOC Lab
+date: 2026-12-10
+tags:
+    - attack.defense_evasion
+    - attack.t1218.011
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\rundll32.exe'
+    selection_cli:
+        CommandLine|contains:
+            - 'vbscript:'
+            - 'javascript:'
+            - 'RunHTMLApplication'
+    condition: all of selection_*
+falsepositives:
+    - Unlikely
+level: high

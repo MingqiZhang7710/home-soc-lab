@@ -1,0 +1,1 @@
+(data.win.system.channel:Microsoft\-Windows\-Sysmon\/Operational AND data.win.system.eventID:1) AND (data.win.eventdata.image:*\\\\systeminfo.exe AND (data.win.eventdata.parentImage:(*\\\\cmd.exe OR *\\\\powershell.exe OR *\\\\pwsh.exe)))
